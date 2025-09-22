@@ -19,7 +19,7 @@ Currently, the APIs are tested using **Postman**.
 - ## ⚙️ Installation & Setup
 
 1. Clone the repository:
-   git clone https://github.com/your-username/AiDocScan.git
+   git clone https://github.com/Sarim1693/AiDocScan.git
 2. Navigate to the project folder:
 cd AiDocScan
 3. Install dependencies:
